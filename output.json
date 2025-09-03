@@ -1,0 +1,1 @@
+{"errorType":"Runtime.InvalidEntrypoint","errorMessage":"RequestId: 9d766c70-df8c-443e-982c-6d2b772cc9da Error: Couldn't find valid bootstrap(s): [/var/task/bootstrap /opt/bootstrap]"}
